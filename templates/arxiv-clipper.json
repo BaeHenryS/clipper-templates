@@ -3,9 +3,14 @@
 	"name": "arXiv",
 	"behavior": "create",
 	"noteNameFormat": "{{title}}",
-	"path": "Clippings",
+	"path": "References",
 	"noteContentFormat": "{{content}}",
 	"properties": [
+		{
+			"name": "categories",
+			"value": "[[Papers]]",
+			"type": "multitext"
+		},
 		{
 			"name": "title",
 			"value": "{{title}}",
@@ -35,6 +40,11 @@
 			"name": "arxiv",
 			"value": "{{url|split:\\\"/\\\"|slice:4|split:\\\"#\\\"|slice:0,1}}",
 			"type": "text"
+		},
+		{
+			"name": "created",
+			"value": "{{date}}",
+			"type": "date"
 		}
 	],
 	"triggers": [

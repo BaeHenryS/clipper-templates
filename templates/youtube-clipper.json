@@ -37,9 +37,9 @@
 			"type": "text"
 		},
 		{
-			"name": "tags",
-			"value": "videos",
-			"type": "text"
+			"name": "categories",
+			"value": "[[Videos]]",
+			"type": "multitext"
 		}
 	],
 	"triggers": [
